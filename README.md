@@ -1,6 +1,6 @@
 # Geospatial Portfolio: Google Earth Engine and Python
 
-I am a geospatial engineer (M.Sc., Geospatial Engineering, Tribhuvan University) working on land use and land cover change, satellite time series and GeoAI. This repository collects scripts and short write-ups of my remote sensing projects. Each folder has its own README with the question, data, method and limitations.
+I am a geospatial engineer working on land use and land cover change, satellite time series and GeoAI. This repository collects scripts and short write-ups of my remote sensing projects. Each folder has its own README with the question, data, method and limitations.
 
 ## Projects
 
