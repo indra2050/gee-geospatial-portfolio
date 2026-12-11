@@ -2,9 +2,7 @@
 
 Google Earth Engine (JavaScript) workflow that maps burn severity across Gandaki Province by comparing two spring seasons of Sentinel-2 imagery.
 
-<!-- After you add your exported map, delete this line and the comment markers around the next line:
-![Burn severity map](images/burn_severity_map.png)
--->
+![Burn severity map for Gandaki Province: dNBR classes, spring 2023 to spring 2024](images/burn_severity_map.png)
 
 ## Question
 Which parts of Gandaki Province show burn damage between the 2023 and 2024 pre-monsoon seasons, and how severe is it?
