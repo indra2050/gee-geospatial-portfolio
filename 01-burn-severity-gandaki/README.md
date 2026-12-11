@@ -42,9 +42,9 @@ Add one or two sentences here from your own map, for example which districts sho
 3. Change the four date variables to compare other seasons.
 4. Click Run.
 
-<!-- Add your shared script link here once you share it:
-Earth Engine script: PASTE-LINK
--->
+Earth Engine script: [Open the script in the Code Editor](https://code.earthengine.google.com/4ba1d54c8e87ed021708b78ee2e9dc42)
+
+The script reads a boundary asset (`GANDAKI`) from my own Earth Engine account. Replace it with your own boundary to run it.
 
 ## Limitations and next steps
 - The comparison is between the same season in two years, not a before-and-after of one dated fire event.
