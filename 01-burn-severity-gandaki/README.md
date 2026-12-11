@@ -34,7 +34,7 @@ How much forest burned in Gandaki Province each year from 2019 to 2025, how seve
 
 4. In Python (rasterio, GeoPandas, rasterstats, SciPy): burned area per class, Spearman correlation of severity with elevation and slope, a 0-7 fire-recurrence count per forest pixel, and a municipality-level comparison with BIPAD incidents.
 
-## Results (from the associated manuscript)
+## Results (from the unpublished manuscript)
 - **Burned forest:** 722,339 ha over seven years, a mean of 103,191 ha per year. The peak was 2024 (179,885 ha) and the lowest year was 2025 (54,260 ha).
 - **Severity:** Low severity made up 76.5% to 87.9% of burned area each year. High severity never exceeded 1.10%, which points to surface fires rather than stand-replacing fires.
 - **Terrain:** 64.5% of burned forest lies below 2,000 m. Correlations of severity with elevation (pooled rho = 0.045) and slope (pooled rho = -0.046) are weak, and the sign for elevation changes between years.
@@ -51,7 +51,7 @@ How much forest burned in Gandaki Province each year from 2019 to 2025, how seve
 | 2024 | 179,885 | 151,616 | 24,306 | 3,732 | 231 |
 | 2025 | 54,260 | 47,693 | 5,906 | 628 | 33 |
 
-Associated manuscript: Subedi, I.K., *Spatiotemporal Assessment of Forest Fire Burn Severity in Gandaki Province, Nepal, Using Sentinel-2 Imagery and Google Earth Engine (2019-2025)*.
+Associated manuscript (unpublished, in preparation): Subedi, I.K., *Spatiotemporal Assessment of Forest Fire Burn Severity in Gandaki Province, Nepal, Using Sentinel-2 Imagery and Google Earth Engine (2019-2025)*. These results are preliminary until the paper is peer reviewed.
 
 ## Limitations (from the manuscript)
 - BIPAD records start in 2021, so validation covers five of the seven years.
