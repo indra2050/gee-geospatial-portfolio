@@ -64,6 +64,17 @@ data/
 
 Public data sources: Landsat Collection 2 Level-2 (USGS / Earth Engine Data Catalog), SRTM (NASA/USGS), ESA WorldCover (https://esa-worldcover.org), ICIMOD Regional Database System (https://rds.icimod.org).
 
+## Using your own paths
+
+By default the notebook reads its inputs from `notebook/data/` (layout above). If your data is stored elsewhere, create a file `notebook/local_config.py` that defines any of `RASTER_DIR`, `SHAPEFILE_PATH`, `ICIMOD_DIR`, `COMPASS_PATH`, `RAW_COMPASS_PATH` and `OUTPUT_DIR`; the notebook imports it automatically if it exists. The file is listed in `.gitignore`, so machine-specific paths never end up in the repository. Example:
+
+```python
+import os
+RASTER_DIR = r"D:\gis\nawalpur\rasters"
+SHAPEFILE_PATH = r"D:\gis\nawalpur\Nawalpur.shp"
+OUTPUT_DIR = os.path.join(RASTER_DIR, "python_outputs")
+```
+
 ## Setup
 
 ```bash
